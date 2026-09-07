@@ -8,7 +8,7 @@ function Home() {
   return (
     <div>
       <h2>Welcome {user.username}</h2>
-
+      {/* <h2>Welcome {user?.username}</h2> ---------> Ai Idea */}
       <button onClick={() => dispatch(logout())}>Logout</button>
     </div>
   );
